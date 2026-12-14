@@ -1,5 +1,31 @@
 # Accessibility
 
-Use native range arrows, Home and End for Wire Loop, the two Die Set axes, and Cool Halo. Use Space to toggle petal checkboxes, Enter or Space for fill, clear, aperture, sector and centering buttons, and your browser's select commands for glass finish. A labeled focus target and textual output expose each decision without reference to color or Canvas art.
+The native controls and their text communicate the selection. Canvas is an illustration of that selection, not a required control or a substitute for a label.
 
-Reduced motion renders the committed state immediately. Real Chromium tests cover the gallery and independent routes at desktop and 390 px, user actions, event payloads, intermediate pixel changes and final parity. This is not an exhaustive accessibility certification.
+| Control | Keyboard | Information to check |
+| --- | --- | --- |
+| Wire Loop | Tab to range; arrows, Home and End | Selected percent |
+| Enamel Pour | Tab to fill and clear; Enter or Space | Count of filled cells, including empty and full |
+| Bloom Glint | Tab to each petal; Space | Three independent checkbox states |
+| Furnace Aperture | Tab to button; Enter or Space | Open or closed state |
+| Sector Gauge | Tab to buttons; Enter or Space | Current quarter-turn selection |
+| Glass Clarity | Tab to select; use native choice keys | Frosted, translucent or clear label |
+| Die Set | Tab to each axis or Center; arrows/Home/End on each axis; Enter/Space on Center | Two labeled offsets |
+| Cool Halo | Tab to range; arrows, Home and End | Visual cooling percent, not temperature |
+
+## Reduced motion
+
+With `prefers-reduced-motion: reduce`, the art renders the settled state immediately. Values, text, and user events are unchanged. No workflow requires timing an input to the illustration. To compare the two modes, use the same documented keyboard interaction in each and check that the final value is identical.
+
+## Integrating safely
+
+Place each control under a heading or label that describes its job in your application. Keep the visible focus treatment when theming the host. Don't infer state from the hue of glass, a shadow, an animation frame, or elapsed time. Use the [public values and events](docs/API.md) and supply application feedback separately when a save or external operation succeeds or fails. These components are not form-associated; the host owns form labels, submission and reset behavior for mirrored fields.
+
+## Verification checklist
+
+- Navigate an isolated [demo](https://brajesh31-dev.github.io/enamel-orbit-ui/) with Tab, Shift+Tab and the native keys above. Check focus is visible, names identify controls and their text matches state.
+- Check a narrow viewport and zoom for clipped labels or unreachable actions.
+- Repeat with reduced motion and confirm the final state and event payload do not change.
+- Use your supported screen readers to verify names, roles and current values in the host app. The automated Chromium checks verify documented interactions and reduced-motion behavior, not full assistive-technology coverage or certification.
+
+Report a reproducible issue with the component, browser, input device and expected result. Include assistive technology and version if relevant, but no personal information.

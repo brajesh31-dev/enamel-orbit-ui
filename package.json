@@ -1,0 +1,53 @@
+{
+  "name": "@brajesh31-dev/enamel-orbit-ui",
+  "version": "1.0.0",
+  "description": "Eight browser-native instruments in an imagined enamel studio: bent wire, isolated glass cells, apertures, offsets and changing light.",
+  "type": "module",
+  "author": "Brajesh Kumar",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/enamel-orbit-ui.git"
+  },
+  "homepage": "https://brajesh31-dev.github.io/enamel-orbit-ui/",
+  "exports": {
+    ".": "./enamel-orbit-ui.js",
+    "./wire-loop": "./wire-loop/wire-loop.js",
+    "./enamel-pour": "./enamel-pour/enamel-pour.js",
+    "./bloom-glint": "./bloom-glint/bloom-glint.js",
+    "./furnace-aperture": "./furnace-aperture/furnace-aperture.js",
+    "./sector-gauge": "./sector-gauge/sector-gauge.js",
+    "./glass-clarity": "./glass-clarity/glass-clarity.js",
+    "./die-set": "./die-set/die-set.js",
+    "./cool-halo": "./cool-halo/cool-halo.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "sideEffects": true,
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "enamel-orbit-ui.js",
+    "LICENSE",
+    "README.md",
+    "wire-loop/wire-loop.js",
+    "enamel-pour/enamel-pour.js",
+    "bloom-glint/bloom-glint.js",
+    "furnace-aperture/furnace-aperture.js",
+    "sector-gauge/sector-gauge.js",
+    "glass-clarity/glass-clarity.js",
+    "die-set/die-set.js",
+    "cool-halo/cool-halo.js"
+  ],
+  "scripts": {
+    "test": "node --test tests/contracts.test.mjs",
+    "build": "node tools/build.mjs",
+    "test:packages": "node tools/verify-packages.mjs",
+    "test:browser": "node tools/browser-test.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.66.0"
+  }
+}

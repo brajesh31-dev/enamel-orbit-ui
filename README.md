@@ -2,6 +2,10 @@
 
 ![An illustrated enamel medallion, curved brass partitions and luminous glass cells](docs/visuals/hero.svg)
 
+[![Open the live studio](https://img.shields.io/badge/Demo-Enamel%20studio-237a83)](https://brajesh31-dev.github.io/enamel-orbit-ui/) [![GitHub Release v1.0.0](https://img.shields.io/badge/Release-v1.0.0-64455e)](https://github.com/brajesh31-dev/enamel-orbit-ui/releases/tag/v1.0.0) [![GitHub Packages: 8 standalone](https://img.shields.io/badge/GitHub%20Packages-8%20standalone-233e5d)](https://github.com/brajesh31-dev/enamel-orbit-ui/packages) [![MIT license](https://img.shields.io/badge/License-MIT-95684c)](LICENSE)
+
+**Web Components · Canvas art · Custom elements · Motion design**
+
 **An imagined enamel studio you can operate, not just watch.**
 
 Bend a wire loop after its mandrel shoes move, fill four separate glaze cells, or open an eight-blade aperture and watch the glow reach its frame. Turn a weighted bezel, inspect etched glass, or position an independent die on two etched axes. Enamel Orbit pairs original procedural art with eight real browser controls and no runtime dependency.

@@ -1,5 +1,6 @@
 # Documentation
 
+- [Architecture and component lifecycle](ARCHITECTURE.md)
 - [API and events](API.md)
 - [Materials, motion and source references](MATERIALS.md)
 - [Accessibility and reduced motion](../ACCESSIBILITY.md)

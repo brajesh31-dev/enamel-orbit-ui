@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/enamel-orbit-ui-sector-gauge",
+  "version": "1.0.0",
+  "description": "Turn a weighted bezel a quarter rotation; a brass counterweight lags the outer selection ring.",
+  "type": "module",
+  "author": "Brajesh Kumar",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/enamel-orbit-ui.git",
+    "directory": "sector-gauge"
+  },
+  "homepage": "https://brajesh31-dev.github.io/enamel-orbit-ui/sector-gauge/",
+  "exports": {
+    ".": "./sector-gauge.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "sideEffects": true,
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "sector-gauge.js",
+    "LICENSE",
+    "README.md"
+  ]
+}

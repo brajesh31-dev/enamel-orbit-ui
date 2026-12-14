@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/enamel-orbit-ui-glass-clarity",
+  "version": "1.0.0",
+  "description": "Select frosted, translucent, or clear enamel and see the underlying guilloche separate from the reflection.",
+  "type": "module",
+  "author": "Brajesh Kumar",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/enamel-orbit-ui.git",
+    "directory": "glass-clarity"
+  },
+  "homepage": "https://brajesh31-dev.github.io/enamel-orbit-ui/glass-clarity/",
+  "exports": {
+    ".": "./glass-clarity.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "sideEffects": true,
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "glass-clarity.js",
+    "LICENSE",
+    "README.md"
+  ]
+}

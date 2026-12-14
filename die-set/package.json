@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/enamel-orbit-ui-die-set",
+  "version": "1.0.0",
+  "description": "Move a two-axis punch over a guide grid; its die and separate target shadow reveal the selected offset.",
+  "type": "module",
+  "author": "Brajesh Kumar",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/enamel-orbit-ui.git",
+    "directory": "die-set"
+  },
+  "homepage": "https://brajesh31-dev.github.io/enamel-orbit-ui/die-set/",
+  "exports": {
+    ".": "./die-set.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "sideEffects": true,
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "die-set.js",
+    "LICENSE",
+    "README.md"
+  ]
+}

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1140 482" role="img" aria-labelledby="title desc">
+<title id="title">Enamel Orbit UI</title><desc id="desc">An original elliptical enamel medallion made of teal, vermilion and violet cells divided by copper ribs, beside the Enamel Orbit title.</desc>
+<defs>
+ <linearGradient id="dark" x2=".85" y2="1"><stop stop-color="#64536c"/><stop offset=".49" stop-color="#42394f"/><stop offset="1" stop-color="#26364a"/></linearGradient>
+ <linearGradient id="rim" x2="1" y2=".78"><stop stop-color="#f1d39c"/><stop offset=".28" stop-color="#a97d62"/><stop offset=".35" stop-color="#674759"/><stop offset=".67" stop-color="#cd9f81"/><stop offset="1" stop-color="#5a5267"/></linearGradient>
+ <linearGradient id="teal" x2=".87" y2=".85"><stop stop-color="#a4c3b4"/><stop offset=".27" stop-color="#75a4a4"/><stop offset=".56" stop-color="#486f87"/><stop offset="1" stop-color="#375271"/></linearGradient>
+ <linearGradient id="rose" x2=".64" y2="1"><stop stop-color="#e4b0aa"/><stop offset=".31" stop-color="#c87587"/><stop offset=".77" stop-color="#875b89"/><stop offset="1" stop-color="#664b78"/></linearGradient>
+ <linearGradient id="violet" x2=".72" y2=".84"><stop stop-color="#bdb0d3"/><stop offset=".39" stop-color="#9e90bc"/><stop offset=".74" stop-color="#63618f"/><stop offset="1" stop-color="#4d5279"/></linearGradient>
+ <linearGradient id="amber" x2=".72" y2=".85"><stop stop-color="#ecd5a9"/><stop offset=".37" stop-color="#c49a7c"/><stop offset=".77" stop-color="#a46f70"/><stop offset="1" stop-color="#7b5c75"/></linearGradient>
+ <linearGradient id="shine" x2=".9" y2=".4"><stop stop-color="#fff5cf" stop-opacity="0"/><stop offset=".32" stop-color="#fff5cf" stop-opacity=".57"/><stop offset=".56" stop-color="#fff5cf" stop-opacity=".25"/><stop offset="1" stop-color="#fff5cf" stop-opacity="0"/></linearGradient>
+ <radialGradient id="cast"><stop stop-color="#151d32" stop-opacity=".82"/><stop offset="1" stop-color="#192237" stop-opacity="0"/></radialGradient>
+ <pattern id="lines" width="8" height="12" patternUnits="userSpaceOnUse"><path d="M0 12 8 0m-5 12 5-7" stroke="#c6aeb3" stroke-width=".75" opacity=".15"/></pattern>
+ <pattern id="glass" width="19" height="13" patternUnits="userSpaceOnUse"><circle cx="3" cy="7" r=".6" fill="#f8dbb0" opacity=".41"/><circle cx="11" cy="3" r=".7" fill="#fcecc7" opacity=".52"/><circle cx="16" cy="9" r=".55" fill="#442f4e" opacity=".29"/></pattern>
+ <clipPath id="band"><ellipse cx="818" cy="228" rx="234" ry="152"/></clipPath>
+</defs>
+<rect x="1" y="1" width="1138" height="480" rx="26" fill="url(#dark)" stroke="#c8aa9a" stroke-width="2"/>
+<rect x="17" y="17" width="1106" height="448" rx="17" fill="url(#lines)" stroke="#ddc6b1" stroke-opacity=".29"/>
+<path d="M45 78V47h53m997 31V47h-53M45 405v30h53m997-30v30h-53" fill="none" stroke="#f0d2a8" stroke-width="1.4" opacity=".76"/>
+<g fill="#ecd3b7" font-family="system-ui,sans-serif">
+ <text x="85" y="110" font-size="14" font-weight="650" letter-spacing="4.3">THE ENAMEL STUDIO / EO 01–08</text>
+ <text x="86" y="335" fill="#efdfce" font-size="21">Metal bends. Glass settles.</text>
+ <text x="86" y="367" fill="#efdfce" font-size="21">Light moves in its own time.</text>
+ <text x="86" y="414" font-size="14" letter-spacing="2.1">8 BROWSER-NATIVE INSTRUMENTS</text>
+</g>
+<g fill="#f5e8d4" font-family="Georgia,'Times New Roman',serif">
+ <text x="78" y="213" font-size="86" letter-spacing="-4">Enamel</text>
+ <text x="78" y="286" font-size="82" letter-spacing="-4">Orbit UI</text>
+</g>
+<ellipse cx="828" cy="332" rx="277" ry="107" fill="url(#cast)"/>
+<g transform="rotate(-10 818 228)">
+ <ellipse cx="818" cy="235" rx="246" ry="165" fill="url(#rim)" stroke="#e1bf97" stroke-width="2"/>
+ <ellipse cx="818" cy="228" rx="242" ry="160" fill="#3e3c5c" stroke="#f0d1a4" stroke-width="2.6"/>
+ <g clip-path="url(#band)" stroke="url(#rim)" stroke-width="5">
+  <path d="M563 171q151-121 251 37-66 87-237 46z" fill="url(#teal)"/>
+  <path d="M649 42q120 10 187 143-25 37-68 42-34-114-157-106z" fill="url(#violet)"/>
+  <path d="M804 77q105-61 185 41-52 100-148 88-21-72-37-129z" fill="url(#rose)"/>
+  <path d="M860 203q119-104 213 6 13 62-35 91-115 28-187-70z" fill="url(#teal)"/>
+  <path d="M566 259q177-59 244-26-63 117-134 143-82-18-110-117z" fill="url(#amber)"/>
+  <path d="M816 239q-13 93-128 138 103 36 190 4-6-79-62-142z" fill="url(#rose)"/>
+  <path d="M844 221q63 107 181 79-22 79-148 89-8-108-52-150z" fill="url(#violet)"/>
+  <rect x="581" y="75" width="480" height="311" stroke="none" fill="url(#glass)"/>
+  <path d="M560 258q175-133 500-144l24 26q-330 1-508 145zm45 32q200-96 451-100l7 10q-294 19-450 108z" stroke="none" fill="url(#shine)"/>
+ </g>
+ <ellipse cx="818" cy="228" rx="234" ry="152" fill="none" stroke="url(#rim)" stroke-width="5.5"/>
+ <ellipse cx="817" cy="224" rx="23" ry="17" fill="url(#amber)" stroke="#e6c294" stroke-width="2"/>
+ <path d="M806 222q13-10 23 0" fill="none" stroke="#f6d5a1" stroke-width="1.5"/>
+</g>
+</svg>

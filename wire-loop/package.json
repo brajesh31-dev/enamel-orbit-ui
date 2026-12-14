@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/enamel-orbit-ui-wire-loop",
+  "version": "1.0.0",
+  "description": "Move two mandrel shoes apart; the wire contour and adjoining partition bend after the shoes lead.",
+  "type": "module",
+  "author": "Brajesh Kumar",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/enamel-orbit-ui.git",
+    "directory": "wire-loop"
+  },
+  "homepage": "https://brajesh31-dev.github.io/enamel-orbit-ui/wire-loop/",
+  "exports": {
+    ".": "./wire-loop.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "sideEffects": true,
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "wire-loop.js",
+    "LICENSE",
+    "README.md"
+  ]
+}

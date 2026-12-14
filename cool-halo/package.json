@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/enamel-orbit-ui-cool-halo",
+  "version": "1.0.0",
+  "description": "Move a visual cooling level; concentric rings travel separately while a hot center settles to a cooler color.",
+  "type": "module",
+  "author": "Brajesh Kumar",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/enamel-orbit-ui.git",
+    "directory": "cool-halo"
+  },
+  "homepage": "https://brajesh31-dev.github.io/enamel-orbit-ui/cool-halo/",
+  "exports": {
+    ".": "./cool-halo.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "sideEffects": true,
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "cool-halo.js",
+    "LICENSE",
+    "README.md"
+  ]
+}

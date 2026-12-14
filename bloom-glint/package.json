@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/enamel-orbit-ui-bloom-glint",
+  "version": "1.0.0",
+  "description": "Select three glass petals independently; their surface highlights and the neighboring metal ribs respond.",
+  "type": "module",
+  "author": "Brajesh Kumar",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/enamel-orbit-ui.git",
+    "directory": "bloom-glint"
+  },
+  "homepage": "https://brajesh31-dev.github.io/enamel-orbit-ui/bloom-glint/",
+  "exports": {
+    ".": "./bloom-glint.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "sideEffects": true,
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "bloom-glint.js",
+    "LICENSE",
+    "README.md"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/enamel-orbit-ui-furnace-aperture",
+  "version": "1.0.0",
+  "description": "Release an eight-blade aperture; the blades clear before the curved enamel glow reaches the frame.",
+  "type": "module",
+  "author": "Brajesh Kumar",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/enamel-orbit-ui.git",
+    "directory": "furnace-aperture"
+  },
+  "homepage": "https://brajesh31-dev.github.io/enamel-orbit-ui/furnace-aperture/",
+  "exports": {
+    ".": "./furnace-aperture.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "sideEffects": true,
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "furnace-aperture.js",
+    "LICENSE",
+    "README.md"
+  ]
+}

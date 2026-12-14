@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/enamel-orbit-ui-enamel-pour",
+  "version": "1.0.0",
+  "description": "Complete or undo one pour at a time; molten-color graphics rise behind the moving tool and stay within four separate cells.",
+  "type": "module",
+  "author": "Brajesh Kumar",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/enamel-orbit-ui.git",
+    "directory": "enamel-pour"
+  },
+  "homepage": "https://brajesh31-dev.github.io/enamel-orbit-ui/enamel-pour/",
+  "exports": {
+    ".": "./enamel-pour.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "sideEffects": true,
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "enamel-pour.js",
+    "LICENSE",
+    "README.md"
+  ]
+}

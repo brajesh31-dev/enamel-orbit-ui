@@ -6,20 +6,20 @@
 
 Bend a wire loop after its mandrel shoes move, fill four separate glaze cells, or open an eight-blade aperture and watch the glow reach its frame. Turn a weighted bezel, inspect etched glass, or position an independent die on two etched axes. Enamel Orbit pairs original procedural art with eight real browser controls and no runtime dependency.
 
-[**Live studio**](https://brajesh31-dev.github.io/enamel-orbit-ui/) · [Collection](#collection) · [Quickstart](#quickstart) · [Technical documents](docs/README.md) · [Distribution](#distribution)
+[**Live studio**](https://brajesh31-dev.github.io/enamel-orbit-ui/) · [Collection](#collection) · [Quickstart](#quickstart) · [Technical documents](docs/README.md) · [Distribution](#distribution) · [Release v1.0.0](https://github.com/brajesh31-dev/enamel-orbit-ui/releases/tag/v1.0.0) · [Architecture](docs/ARCHITECTURE.md) · [Accessibility](ACCESSIBILITY.md)
 
 ## Collection
 
-| Component | Element | Studio action | Install command, after publication |
+| Component | Element | Studio action | Install from GitHub Packages |
 | --- | --- | --- | --- |
-| [Wire Loop](https://brajesh31-dev.github.io/enamel-orbit-ui/wire-loop/) · [API](wire-loop/README.md) | `<enamel-orbit-wire-loop>` | Move two mandrel shoes apart; the wire contour and adjoining partition bend after the shoes lead. | `npm install @brajesh31-dev/enamel-orbit-ui-wire-loop` |
-| [Enamel Pour](https://brajesh31-dev.github.io/enamel-orbit-ui/enamel-pour/) · [API](enamel-pour/README.md) | `<enamel-orbit-enamel-pour>` | Complete or undo one pour at a time; molten-color graphics rise behind the moving tool and stay within four separate cells. | `npm install @brajesh31-dev/enamel-orbit-ui-enamel-pour` |
-| [Bloom Glint](https://brajesh31-dev.github.io/enamel-orbit-ui/bloom-glint/) · [API](bloom-glint/README.md) | `<enamel-orbit-bloom-glint>` | Select three glass petals independently; their surface highlights and the neighboring metal ribs respond. | `npm install @brajesh31-dev/enamel-orbit-ui-bloom-glint` |
-| [Furnace Aperture](https://brajesh31-dev.github.io/enamel-orbit-ui/furnace-aperture/) · [API](furnace-aperture/README.md) | `<enamel-orbit-furnace-aperture>` | Release an eight-blade aperture; the blades clear before the curved enamel glow reaches the frame. | `npm install @brajesh31-dev/enamel-orbit-ui-furnace-aperture` |
-| [Sector Gauge](https://brajesh31-dev.github.io/enamel-orbit-ui/sector-gauge/) · [API](sector-gauge/README.md) | `<enamel-orbit-sector-gauge>` | Turn a weighted bezel a quarter rotation; a brass counterweight lags the outer selection ring. | `npm install @brajesh31-dev/enamel-orbit-ui-sector-gauge` |
-| [Glass Clarity](https://brajesh31-dev.github.io/enamel-orbit-ui/glass-clarity/) · [API](glass-clarity/README.md) | `<enamel-orbit-glass-clarity>` | Select frosted, translucent, or clear enamel and see the underlying guilloche separate from the reflection. | `npm install @brajesh31-dev/enamel-orbit-ui-glass-clarity` |
-| [Die Set](https://brajesh31-dev.github.io/enamel-orbit-ui/die-set/) · [API](die-set/README.md) | `<enamel-orbit-die-set>` | Move a two-axis punch over a guide grid; its die and separate target shadow reveal the selected offset. | `npm install @brajesh31-dev/enamel-orbit-ui-die-set` |
-| [Cool Halo](https://brajesh31-dev.github.io/enamel-orbit-ui/cool-halo/) · [API](cool-halo/README.md) | `<enamel-orbit-cool-halo>` | Move a visual cooling level; concentric rings travel separately while a hot center settles to a cooler color. | `npm install @brajesh31-dev/enamel-orbit-ui-cool-halo` |
+| [Wire Loop](https://brajesh31-dev.github.io/enamel-orbit-ui/wire-loop/) · [API](wire-loop/README.md) | `<enamel-orbit-wire-loop>` | Move two mandrel shoes apart; the wire contour and adjoining partition bend after the shoes lead. | `npm install @brajesh31-dev/enamel-orbit-ui-wire-loop@1.0.0` |
+| [Enamel Pour](https://brajesh31-dev.github.io/enamel-orbit-ui/enamel-pour/) · [API](enamel-pour/README.md) | `<enamel-orbit-enamel-pour>` | Complete or undo one pour at a time; molten-color graphics rise behind the moving tool and stay within four separate cells. | `npm install @brajesh31-dev/enamel-orbit-ui-enamel-pour@1.0.0` |
+| [Bloom Glint](https://brajesh31-dev.github.io/enamel-orbit-ui/bloom-glint/) · [API](bloom-glint/README.md) | `<enamel-orbit-bloom-glint>` | Select three glass petals independently; their surface highlights and the neighboring metal ribs respond. | `npm install @brajesh31-dev/enamel-orbit-ui-bloom-glint@1.0.0` |
+| [Furnace Aperture](https://brajesh31-dev.github.io/enamel-orbit-ui/furnace-aperture/) · [API](furnace-aperture/README.md) | `<enamel-orbit-furnace-aperture>` | Release an eight-blade aperture; the blades clear before the curved enamel glow reaches the frame. | `npm install @brajesh31-dev/enamel-orbit-ui-furnace-aperture@1.0.0` |
+| [Sector Gauge](https://brajesh31-dev.github.io/enamel-orbit-ui/sector-gauge/) · [API](sector-gauge/README.md) | `<enamel-orbit-sector-gauge>` | Turn a weighted bezel a quarter rotation; a brass counterweight lags the outer selection ring. | `npm install @brajesh31-dev/enamel-orbit-ui-sector-gauge@1.0.0` |
+| [Glass Clarity](https://brajesh31-dev.github.io/enamel-orbit-ui/glass-clarity/) · [API](glass-clarity/README.md) | `<enamel-orbit-glass-clarity>` | Select frosted, translucent, or clear enamel and see the underlying guilloche separate from the reflection. | `npm install @brajesh31-dev/enamel-orbit-ui-glass-clarity@1.0.0` |
+| [Die Set](https://brajesh31-dev.github.io/enamel-orbit-ui/die-set/) · [API](die-set/README.md) | `<enamel-orbit-die-set>` | Move a two-axis punch over a guide grid; its die and separate target shadow reveal the selected offset. | `npm install @brajesh31-dev/enamel-orbit-ui-die-set@1.0.0` |
+| [Cool Halo](https://brajesh31-dev.github.io/enamel-orbit-ui/cool-halo/) · [API](cool-halo/README.md) | `<enamel-orbit-cool-halo>` | Move a visual cooling level; concentric rings travel separately while a hot center settles to a cooler color. | `npm install @brajesh31-dev/enamel-orbit-ui-cool-halo@1.0.0` |
 
 ## Choreography study
 
@@ -50,11 +50,18 @@ proof.addEventListener('enamel-orbit-change', (event) => {
 
 | Channel | Status |
 | --- | --- |
-| GitHub Pages | Workflow prepared; publication and live test pending |
-| Reviewed source / local npm pack | Independently packable; no authentication needed |
-| GitHub Releases | No release yet; do not treat locals as published |
-| GitHub Packages | Workflow staged; no registry package claimed |
-| Public npm | Not published; verify separately |
+| GitHub Pages | [Live studio and isolated demos](https://brajesh31-dev.github.io/enamel-orbit-ui/) |
+| GitHub Releases | [v1.0.0](https://github.com/brajesh31-dev/enamel-orbit-ui/releases/tag/v1.0.0): standalone tarballs, browser ZIP and checksums |
+| GitHub Packages | [Published packages](https://github.com/brajesh31-dev/enamel-orbit-ui/packages), one umbrella plus eight standalone controls; requires GitHub Packages authentication |
+| Public npm (npmjs.com) | Not published; the install commands above use the GitHub npm registry |
+
+To use the table’s install commands, configure your project’s `.npmrc` to route this scope to GitHub Packages:
+
+~~~ini
+@brajesh31-dev:registry=https://npm.pkg.github.com
+~~~
+
+Authenticate with a credential that has package read access and keep the token outside version control. Then install a standalone package such as `npm install @brajesh31-dev/enamel-orbit-ui-bloom-glint@1.0.0`; import it from your browser entry point and render `<enamel-orbit-bloom-glint></enamel-orbit-bloom-glint>`. For a no-auth alternative, download its tarball from the tagged release and install the downloaded file with npm.
 
 Run `npm pack ./bloom-glint --ignore-scripts` from the root to get a standalone tarball, then install that local path in a browser app. The umbrella `@brajesh31-dev/enamel-orbit-ui` registers all eight or exposes one subpath per control.
 

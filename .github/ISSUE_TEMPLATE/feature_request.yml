@@ -1,0 +1,27 @@
+name: Feature request
+description: Propose a distinct useful task
+body:
+  - type: markdown
+    attributes:
+      value: Use fictional inputs and never attach credentials or confidential artwork.
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: "Who needs this?"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps or task
+      description: "What existing control is closest?"
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected result
+      description: "How should it operate with keyboard and reduced motion?"
+    validations:
+      required: true

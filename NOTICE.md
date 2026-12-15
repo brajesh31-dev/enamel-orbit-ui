@@ -1,0 +1,3 @@
+# Artwork and project notice
+
+Original Enamel Orbit UI code and procedural artwork © 2026 Brajesh Kumar, distributed under the [MIT License](LICENSE). The museum pages linked in [Materials](docs/MATERIALS.md) are external reading references; their images, motifs, inscriptions and audio are not bundled. The hero is an authored project graphic and the contact sheet uses the project's Canvas output. Keep the MIT notice when redistributing substantial portions. Development tooling and linked external websites have separate terms and are not included in the runtime archive. This is a current distribution notice, not a change of attribution.

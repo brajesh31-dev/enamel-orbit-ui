@@ -1,3 +1,13 @@
-# Enamel Orbit documentation
+# Enamel Orbit UI
 
-See the maintained [llms.txt](llms.txt) index. This legacy path is retained for existing references.
+> Eight browser-native controls inspired by enamel and cloisonné. Independent Canvas art illustrates semantic native state.
+
+- [Documentation index](docs/README.md)
+- [Quickstart](QUICKSTART.md)
+- [Integration](docs/INTEGRATION.md)
+- [API](docs/API.md)
+- [Architecture](docs/ARCHITECTURE.md)
+- [Materials](docs/MATERIALS.md)
+- [Choreography](docs/CHOREOGRAPHY.md)
+- [Accessibility](ACCESSIBILITY.md)
+- [Verification](docs/VERIFICATION.md)

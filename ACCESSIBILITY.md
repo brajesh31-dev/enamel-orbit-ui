@@ -29,3 +29,6 @@ Place each control under a heading or label that describes its job in your appli
 - Use your supported screen readers to verify names, roles and current values in the host app. The automated Chromium checks verify documented interactions and reduced-motion behavior, not full assistive-technology coverage or certification.
 
 Report a reproducible issue with the component, browser, input device and expected result. Include assistive technology and version if relevant, but no personal information.
+
+
+For a consuming application, include the control name in the surrounding content, preserve text and native focus, and use an appropriate live region only for genuinely new host feedback. Use equal native inputs under default and reduced motion to compare state parity. Test forced colors, zoom, and the screen readers your application supports. See [Compatibility](COMPATIBILITY.md) and [Support](SUPPORT.md).

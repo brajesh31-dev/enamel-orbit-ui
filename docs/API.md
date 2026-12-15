@@ -16,3 +16,8 @@ Load one module in a browser client (or use the umbrella). Each component emits 
 For single-key controls write `element.value` (aliases: Furnace Aperture also exposes `open`); Die Set takes an object. Initial attributes use each schema key, except Glass Clarity reads `value` and Furnace Aperture uses the presence of `open`. Controls read initial attributes on connection and do not observe mutations. Numeric inputs clamp and round; Events update your state synchronously; animations are not a promise that an external operation succeeded.
 
 These elements are browser-only and are not form-associated. For an application form mirror values into named fields, handle reset yourself and validate submitted values normally. The shadow structure and Canvas paths are not public APIs.
+
+
+## Integration example
+
+In the [studio recipe](../examples/studio-recipe/index.html), the guest page reads `wire.value`, `glass.value` and `die.value` into local JSON. It listens only for effective user changes, draws feedback separately, and sets all three public properties without treating programmatic restore as fresh input. Set two-axis values as an object and avoid inferring their relationship from visual translation. Use [Integration](INTEGRATION.md) for browser imports, SSR and packaging.

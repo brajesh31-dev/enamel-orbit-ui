@@ -12,6 +12,16 @@ Bend a wire loop after its mandrel shoes move, fill four separate glaze cells, o
 
 [**Live studio**](https://brajesh31-dev.github.io/enamel-orbit-ui/) · [Collection](#collection) · [Quickstart](#quickstart) · [Technical documents](docs/README.md) · [Distribution](#distribution) · [Release v1.0.0](https://github.com/brajesh31-dev/enamel-orbit-ui/releases/tag/v1.0.0) · [Architecture](docs/ARCHITECTURE.md) · [Accessibility](ACCESSIBILITY.md)
 
+## Contents
+
+- [🎛️ Collection](#collection)
+- [🎞️ Choreography study](#choreography-study)
+- [⚡ Quickstart](#quickstart)
+- [🧩 Reuse a control in a host](#reuse-a-control-in-a-host)
+- [📦 Distribution](#distribution)
+- [✅ Development and verification](#development-and-verification)
+- [License and community](#license-and-community)
+
 ## Collection
 
 | Component | Element | Studio action | Install from GitHub Packages |
@@ -50,6 +60,12 @@ proof.addEventListener('enamel-orbit-change', (event) => {
 });
 ~~~
 
+## Reuse a control in a host
+
+Open the [studio recipe example](examples/studio-recipe/index.html) to combine **Wire Loop**, **Glass Clarity**, and **Die Set** into one local visual preset. The example reads semantic values, never pixels or animation frames. Try changing a control, reading the preset as JSON, and restoring it without triggering a second user event.
+
+The elements are not form-associated. A host owns field names, validation, submission, and what it stores. The [integration guide](docs/INTEGRATION.md) covers client imports, standalone packages, and hydration. Compare the original [choreography](docs/CHOREOGRAPHY.md) in normal and reduced motion before making material changes.
+
 ## Distribution
 
 | Channel | Status |
@@ -79,6 +95,11 @@ npm run test:packages
 npm run test:browser
 ~~~
 
-The browser test uses Chromium and the built Pages routes. Set `CHROME_PATH` if necessary. For keyboard and reduced-motion support see [ACCESSIBILITY](ACCESSIBILITY.md). The [API](docs/API.md) documents initial values, user events and integration limits. Read [RELEASE](RELEASE.md) before publishing.
+The [verification guide](docs/VERIFICATION.md) separates browser timing, docs, hosted security results and existing artifact digests. The browser test uses Chromium and the built Pages routes. Set `CHROME_PATH` if necessary. For keyboard and reduced-motion support see [ACCESSIBILITY](ACCESSIBILITY.md). The [API](docs/API.md) documents initial values, user events and integration limits. Read [RELEASE](RELEASE.md) before publishing.
+
+## License and community
+
+Use the [quickstart](QUICKSTART.md) for a short walkthrough, or the [documentation index](docs/README.md) for cross-platform verification, compatibility, asset notes and troubleshooting. See [Support](SUPPORT.md), [Code of Conduct](CODE_OF_CONDUCT.md), [Contributing](CONTRIBUTING.md), and [Security](SECURITY.md) for ways to participate.
 
 Original code and procedural artwork © 2026 [Brajesh Kumar](https://github.com/brajesh31-dev), [MIT](LICENSE). Museum sources are linked for design context only; collection images and inscriptions are not used.
+See [Notice](NOTICE.md), [Privacy](PRIVACY.md), and [Limitations](DISCLAIMER.md). The studio controls represent visual parameters, not real material settings or actual apparatus.

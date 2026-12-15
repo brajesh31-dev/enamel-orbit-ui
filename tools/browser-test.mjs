@@ -7,7 +7,7 @@ import {createRequire} from 'node:module';
 
 const require=createRequire(import.meta.url);
 const {chromium}=require('playwright');
-const type={'.js':'text/javascript','.css':'text/css','.html':'text/html','.txt':'text/plain','.json':'application/json'};
+const type={'.js':'text/javascript','.css':'text/css','.html':'text/html','.txt':'text/plain','.json':'application/json','.png':'image/png','.svg':'image/svg+xml'};
 const dist=resolve('dist');
 const server=createServer(async(req,res)=>{
   try{
@@ -72,6 +72,20 @@ try{
         if(process.env.ENAMEL_QA)frames.push({slug,images:[before,middle,final]});
       }
     }
+    assert.equal((await page.goto(origin+'/examples/studio-recipe/')).status(),200);
+    assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+    const settings=async()=>JSON.parse(await page.locator('#preset').textContent());
+    assert.deepEqual(await settings(),{wire:32,glass:'translucent',die:{yaw:-8,pitch:11}});
+    await page.evaluate(()=>{window.recipeEvents=0;document.addEventListener('enamel-orbit-change',()=>window.recipeEvents++);});
+    await page.getByRole('button',{name:'Apply example preset'}).click();
+    assert.deepEqual(await settings(),{wire:64,glass:'clear',die:{yaw:5,pitch:-4}});
+    assert.equal(await page.evaluate(()=>window.recipeEvents),0);
+    await page.locator('enamel-orbit-wire-loop').getByRole('slider',{name:'Loop opening'}).press('End');
+    assert.deepEqual(await settings(),{wire:100,glass:'clear',die:{yaw:5,pitch:-4}});
+    assert.equal(await page.evaluate(()=>window.recipeEvents),1);
+    await page.getByRole('button',{name:'Restore initial values'}).click();
+    assert.deepEqual(await settings(),{wire:32,glass:'translucent',die:{yaw:-8,pitch:11}});
+    assert.equal(await page.evaluate(()=>window.recipeEvents),1);
     assert.deepEqual(errors,[]);
     console.log('Browser passed gallery and 8 isolated routes at '+setting.width+' px ('+setting.reducedMotion+'), native controls, events, Canvas responses and reduced-motion parity');
     await page.close();

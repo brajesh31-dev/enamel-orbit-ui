@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Enamel Orbit · Local studio preset</title>
+<style>
+:root {color-scheme:dark;background:#232b35;color:#f7e8c5;font:1rem/1.55 system-ui,sans-serif}
+main {max-width:70rem;margin:0 auto;padding:1.2rem}
+a {color:#baeddf}
+.rack {display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr));align-items:start}
+pre {overflow:auto;padding:.9rem;border:1px solid #a68d77;border-radius:.4rem;background:#303945}
+button {font:inherit;min-height:2.75rem;margin:0 .5rem .4rem 0}
+button:focus-visible {outline:3px solid #ffdba4}
+</style>
+</head>
+<body>
+<main>
+<p><a href="../../index.html">Enamel Orbit gallery</a> · <a href="../../docs/API.md">Component API</a></p>
+<h1>Local studio preset</h1>
+<p>Adjust the wire, glass, or two-axis die. This example mirrors fictional visual settings. It saves nothing and represents no physical process.</p>
+<section class="rack" aria-label="Independent studio controls">
+<enamel-orbit-wire-loop></enamel-orbit-wire-loop>
+<enamel-orbit-glass-clarity></enamel-orbit-glass-clarity>
+<enamel-orbit-die-set></enamel-orbit-die-set>
+</section>
+<section aria-label="Preset preview">
+<h2>Current settings</h2>
+<pre id="preset"></pre>
+<p id="status" role="status">No native changes yet.</p>
+<button type="button" id="apply">Apply example preset</button>
+<button type="button" id="reset">Restore initial values</button>
+</section>
+</main>
+<script type="module">
+import '../../wire-loop/wire-loop.js';
+import '../../glass-clarity/glass-clarity.js';
+import '../../die-set/die-set.js';
+
+const wire=document.querySelector('enamel-orbit-wire-loop');
+const glass=document.querySelector('enamel-orbit-glass-clarity');
+const die=document.querySelector('enamel-orbit-die-set');
+const out=document.querySelector('#preset');
+const status=document.querySelector('#status');
+const snapshot=()=>({wire:wire.value,glass:glass.value,die:die.value});
+const original=snapshot();
+const render=()=>{out.textContent=JSON.stringify(snapshot(),null,2);};
+document.querySelector('.rack').addEventListener('enamel-orbit-change',event=>{
+  render();
+  status.textContent='Updated from '+event.target.localName.replace('enamel-orbit-','')+'.';
+});
+function applyPreset(preset,message) {
+  wire.value=preset.wire;
+  glass.value=preset.glass;
+  die.value=preset.die;
+  render();
+  status.textContent=message;
+}
+document.querySelector('#apply').addEventListener('click',()=>applyPreset(
+  {wire:64,glass:'clear',die:{yaw:5,pitch:-4}},
+  'Example preset applied without a native change event.'
+));
+document.querySelector('#reset').addEventListener('click',()=>applyPreset(original,'Initial values restored.'));
+render();
+</script>
+</body>
+</html>

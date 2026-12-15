@@ -1,0 +1,27 @@
+name: Accessibility report
+description: Report an input, label, focus or motion issue
+body:
+  - type: markdown
+    attributes:
+      value: Use fictional inputs and never attach credentials or confidential artwork.
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: "Name component, browser, input and assistive technology."
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps or task
+      description: "Provide the exact steps and motion/zoom settings."
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected result
+      description: "What was inaccessible?"
+    validations:
+      required: true

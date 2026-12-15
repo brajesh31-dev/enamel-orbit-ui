@@ -1,14 +1,13 @@
 # Enamel Orbit UI
 
-Eight browser-native instruments in an imagined enamel studio: bent wire, isolated glass cells, apertures, offsets and changing light.
+> Eight browser-native controls inspired by enamel and cloisonné. Independent Canvas art illustrates semantic native state.
 
-- [Wire Loop](wire-loop/README.md): Move two mandrel shoes apart; the wire contour and adjoining partition bend after the shoes lead.
-- [Enamel Pour](enamel-pour/README.md): Complete or undo one pour at a time; molten-color graphics rise behind the moving tool and stay within four separate cells.
-- [Bloom Glint](bloom-glint/README.md): Select three glass petals independently; their surface highlights and the neighboring metal ribs respond.
-- [Furnace Aperture](furnace-aperture/README.md): Release an eight-blade aperture; the blades clear before the curved enamel glow reaches the frame.
-- [Sector Gauge](sector-gauge/README.md): Turn a weighted bezel a quarter rotation; a brass counterweight lags the outer selection ring.
-- [Glass Clarity](glass-clarity/README.md): Select frosted, translucent, or clear enamel and see the underlying guilloche separate from the reflection.
-- [Die Set](die-set/README.md): Move a two-axis punch over a guide grid; its die and separate target shadow reveal the selected offset.
-- [Cool Halo](cool-halo/README.md): Move a visual cooling level; concentric rings travel separately while a hot center settles to a cooler color.
+- [Documentation index](docs/README.md)
+- [Quickstart](QUICKSTART.md)
+- [Integration](docs/INTEGRATION.md)
 - [API](docs/API.md)
-- [Documentation](docs/README.md)
+- [Architecture](docs/ARCHITECTURE.md)
+- [Materials](docs/MATERIALS.md)
+- [Choreography](docs/CHOREOGRAPHY.md)
+- [Accessibility](ACCESSIBILITY.md)
+- [Verification](docs/VERIFICATION.md)

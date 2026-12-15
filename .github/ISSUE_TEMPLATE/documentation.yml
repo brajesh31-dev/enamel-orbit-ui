@@ -1,0 +1,27 @@
+name: Documentation report
+description: Report a broken link or unclear guide
+body:
+  - type: markdown
+    attributes:
+      value: Use fictional inputs and never attach credentials or confidential artwork.
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: "Link the exact page and heading."
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps or task
+      description: "What did you try?"
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected result
+      description: "What expected result or correction would help?"
+    validations:
+      required: true

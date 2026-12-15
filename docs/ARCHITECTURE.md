@@ -30,3 +30,21 @@ Choose a distinct input and state model before drawing effects. Give it a browse
 ## Distribution boundaries
 
 Pages is a moving preview: `version.json` identifies the deployed commit. The tagged release carries immutable archives and checksums. The GitHub npm registry is a separate install channel from npmjs.com, and an install on one doesn't prove a publication on the other.
+
+
+## From input to a host update
+
+```mermaid
+flowchart LR
+  G[Gallery] --> U[Umbrella]
+  Demo[Standalone route] --> M[Independent module]
+  U --> M
+  I[Native input] --> S[Normalize state]
+  M --> I
+  S --> V[Text and native control state]
+  S --> A[Procedural Canvas follows state]
+  S --> H[Effective user event reaches host]
+  B[Programmatic preset] --> S
+```
+
+A programmatic setter doesn't emit the host event; the diagram's user event belongs to the native-input branch. Theme, Canvas approach and animation state are internal. The [studio recipe](../examples/studio-recipe/index.html) demonstrates hydrating values, committing a user change, and restoring defaults without firing another event. A renderer's frame is not a submit or persistence boundary. See [Integration](INTEGRATION.md).

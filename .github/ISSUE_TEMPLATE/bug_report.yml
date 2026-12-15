@@ -1,0 +1,27 @@
+name: Bug report
+description: Report an incorrect state or behavior
+body:
+  - type: markdown
+    attributes:
+      value: Use fictional inputs and never attach credentials or confidential artwork.
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: "Which instrument, route and browser?"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps or task
+      description: "Which fictional input steps reproduce this?"
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected result
+      description: "Which value, event, or frame should differ?"
+    validations:
+      required: true

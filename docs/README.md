@@ -1,11 +1,14 @@
-# Documentation
+# Enamel Orbit studio documentation
 
-- [Architecture and component lifecycle](ARCHITECTURE.md)
-- [API and events](API.md)
-- [Materials, motion and source references](MATERIALS.md)
-- [Accessibility and reduced motion](../ACCESSIBILITY.md)
-- [Verification and release](../RELEASE.md)
-- [Contributing](../CONTRIBUTING.md)
-- [Security and reporting](../SECURITY.md)
+| Task | Guide |
+| --- | --- |
+| Explore eight original controls | [Quickstart](../QUICKSTART.md) |
+| Import one component, connect it to a host, or use it offline | [Integration](INTEGRATION.md), [API](API.md), [studio recipe](../examples/studio-recipe/index.html) |
+| Understand state and rendering | [Architecture](ARCHITECTURE.md), [Choreography](CHOREOGRAPHY.md) |
+| Trace original visual layers and provenance | [Materials](MATERIALS.md), [asset pipeline](ASSET_PIPELINE.md), [Notice](../NOTICE.md) |
+| Check keyboard, touch and reduced motion | [Accessibility](../ACCESSIBILITY.md), [Compatibility](../COMPATIBILITY.md) |
+| Diagnose missing tags, write a bug, or suggest an improvement | [Troubleshooting](TROUBLESHOOTING.md), [Support](../SUPPORT.md), [Contributing](../CONTRIBUTING.md) |
+| Verify a candidate or release | [Verification](VERIFICATION.md), [Dependency policy](DEPENDENCY_POLICY.md), [Release](../RELEASE.md) |
+| Understand boundaries | [Privacy](../PRIVACY.md), [Limitations](../DISCLAIMER.md), [Project checklist](PROJECT-CHECKLIST.md) |
 
-Eight top-level component folders each carry their own JavaScript, native demo, README, MIT notice and package. The umbrella re-exports them. The explicit Pages build allowlists browser files and writes a deployment SHA. All artwork is drawn with Canvas and generated in the source; no asset network calls are needed. Short input-triggered animation frames stop at rest and are canceled on disconnection; reduced motion presents the settled frame immediately. Screenshots and attribution live in GitHub docs, separate from exported packages.
+The scene drawings are outputs. Native inputs, values and event payloads remain meaningful independently of their Canvas artwork.
